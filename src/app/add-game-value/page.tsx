@@ -104,7 +104,7 @@ export default function AdminPage() {
             onChange={(e) => setPassword(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && login()}
           />
-          <button className="bg-amber-500 disabled:opacity-60 text-white w-full py-2 rounded-xl font-semibold" onClick={login} disabled={busy}>
+          <button className="bg-[#FFD800] disabled:opacity-60 text-[#122244] w-full py-2 rounded-xl font-semibold" onClick={login} disabled={busy}>
             {busy ? "Checking…" : "Login"}
           </button>
         </div>
@@ -132,7 +132,7 @@ export default function AdminPage() {
             <button
               key={key}
               onClick={() => setTab(key)}
-              className={`px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap ${tab === key ? "bg-amber-500 text-white" : "bg-gray-100 text-gray-700"}`}
+              className={`px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap ${tab === key ? "bg-[#FFD800] text-[#122244]" : "bg-gray-100 text-gray-700"}`}
             >
               {text}
             </button>

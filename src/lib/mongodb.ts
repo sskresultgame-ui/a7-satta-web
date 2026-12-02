@@ -172,7 +172,13 @@ export async function getMonthlyChartFromMongo(month: string, year: string): Pro
     if (key) values.set(`${record.resultDate}:${key}`, String(record.result || "XX"));
   }
 
-  const days = new Date(selectedYear, monthIndex + 1, 0).getDate();
+  const daysInMonth = new Date(selectedYear, monthIndex + 1, 0).getDate();
+  // Show dates only up to today (IST): current month stops at today, future months are empty.
+  const todayIST = getISTDateString(); // YYYY-MM-DD
+  const todayPrefix = todayIST.slice(0, 7);
+  const days = prefix < todayPrefix ? daysInMonth
+    : prefix === todayPrefix ? Math.min(daysInMonth, Number(todayIST.slice(8, 10)))
+    : 0;
   const results: ChartRow[] = Array.from({ length: days }, (_, index) => {
     const date = `${prefix}-${String(index + 1).padStart(2, "0")}`;
     return {

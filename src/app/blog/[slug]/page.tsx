@@ -217,7 +217,7 @@ export default async function BlogDetailPage({
           </p>
           <Link
             href="/"
-            className="inline-block bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm px-6 py-2.5 rounded-xl transition-colors"
+            className="inline-block bg-[#FFD800] hover:bg-[#E6C200] text-[#122244] font-semibold text-sm px-6 py-2.5 rounded-xl transition-colors"
           >
             आज का रिजल्ट देखें &rarr;
           </Link>

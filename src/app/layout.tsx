@@ -180,6 +180,7 @@ const jsonLd = {
       "@id": "https://www.a7satta.co/#organization",
       name: "A7 Satta",
       url: "https://www.a7satta.co/",
+      logo: "https://www.a7satta.co/a7-logo.png",
     },
     {
       "@type": "WebPage",
